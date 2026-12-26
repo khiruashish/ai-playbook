@@ -1,0 +1,9 @@
+Noisy picture:    [ 1.1  -0.6   0.92  0.48]
+Perfect guess:    [1. 0. 1. 0.]
+Imperfect guess:  [ 1.08 -0.15  1.03  0.12]
+Keep 0.99: picture share 98%, noise share 2%
+Keep 0.8: picture share 64%, noise share 36%
+Keep 0.3: picture share 9%, noise share 91%
+Keep 0.05: picture share 0%, noise share 100%
+waves and sand -> beach photo {'beach photo': 0.74, 'city photo': 0.26}
+tall buildings -> city photo {'beach photo': 0.26, 'city photo': 0.74}

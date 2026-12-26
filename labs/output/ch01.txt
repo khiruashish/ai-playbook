@@ -1,0 +1,3 @@
+Human rule: 6 links, mistakes: 2
+Learned rule: 3 links, mistakes: 0
+New email is spam: True

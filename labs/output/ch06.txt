@@ -1,0 +1,10 @@
+Round 1 groups [0 0 1 1 1 1] centres [1.5 9. ]
+Round 2 groups [0 0 0 1 1 1] centres [ 2. 11.]
+Round 3 groups [0 0 0 1 1 1] centres [ 2. 11.]
+Round 4 groups [0 0 0 1 1 1] centres [ 2. 11.]
+Same group as customer 1: [ True  True  True False False False]
+Clusters: 1 total spread: 2834.3
+Clusters: 2 total spread: 24.7
+Clusters: 3 total spread: 14.0
+Clusters: 4 total spread: 6.5
+Variation kept with 1 column: 99.8 %

@@ -1,0 +1,4 @@
+First design:                     2,700 per month
+Half the input text:              1,800
+...and 30% served from cache:     1,260
+As a 6-step agent:               16,200

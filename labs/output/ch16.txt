@@ -1,0 +1,6 @@
+Overall accuracy: 90%
+Group A: 95%
+Group B: 70%
+Gap: 25% -> release: False
+Week 1: average 3.17, change +6%, ok
+Week 8: average 5.00, change +67%, ALERT: investigate

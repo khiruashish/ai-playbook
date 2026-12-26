@@ -1,0 +1,6 @@
+Always says safe: accuracy 99.0%, precision 0%, recall 0%
+Real detector   : accuracy 98.6%, precision 40%, recall 80%
+Depth 1: train 84%, test 70%
+Depth 4: train 92%, test 82%
+Depth None: train 100%, test 80%
+Five scores: [0.9  0.82 0.9  0.92 0.75] average: 0.86

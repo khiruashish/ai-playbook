@@ -1,0 +1,13 @@
+Raw rows: 6
+After removing copies: 5
+Cities: ['Paris', 'Rome']
+Fill missing ages with: 25.0
+Training data:
+customer  age  age_missing  age_scaled  is_paris  bought
+     Ana 20.0            0         0.0         1       0
+     Ben 30.0            0         1.0         1       1
+    Cara 25.0            1         0.5         0       0
+Test data:
+customer  age  age_missing  age_scaled  is_paris  bought
+     Dev 40.0            0         2.0         0       1
+     Eli 25.0            1         0.5         1       1

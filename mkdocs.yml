@@ -1,0 +1,111 @@
+site_name: AI Playbook
+site_description: From first principles to production. Sixteen AI chapters with interactive 3D models, real system diagrams, runnable labs and questions with answers.
+site_url: https://khiruashish.github.io/ai-playbook/
+copyright: Example company and incidents are fictional and used for teaching.
+
+theme:
+  name: material
+  language: en
+  font: false            # fonts are self-hosted in docs/assets/fonts
+  favicon: assets/favicon.svg
+  logo: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-sunny, name: Switch to light mode }
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-night, name: Switch to dark mode }
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/playbook.css
+extra_javascript:
+  - path: javascripts/vendor/mermaid.min.js   # self-hosted, so no CDN call
+    defer: true
+  - path: javascripts/diagrams.js
+    defer: true
+  - path: javascripts/scenes.js
+    type: module
+
+# A plain link. Setting repo_url instead would call the GitHub API from every page.
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/khiruashish/ai-playbook
+      name: Source on GitHub
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.highlight: { anchor_linenums: true }
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: diagram    # drawn by docs/javascripts/diagrams.js
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.tasklist: { custom_checkbox: true }
+
+validation:
+  links:
+    anchors: warn
+    not_found: warn
+
+nav:
+  - Home: index.md
+  - Foundations:
+      - 1. What AI is: chapters/01-what-is-ai.md
+      - 2. The maths: chapters/02-maths.md
+      - 3. Python and data tools: chapters/03-python-tools.md
+      - 4. Data and features: chapters/04-data.md
+  - Machine learning:
+      - 5. Supervised learning: chapters/05-supervised.md
+      - 6. Unsupervised learning: chapters/06-unsupervised.md
+      - 7. Evaluation: chapters/07-evaluation.md
+      - 8. Neural networks: chapters/08-neural-networks.md
+      - 9. Computer vision: chapters/09-vision.md
+  - Generative AI:
+      - 10. Transformers: chapters/10-transformers.md
+      - 11. LLMs and prompting: chapters/11-llms.md
+      - 12. RAG and fine-tuning: chapters/12-rag.md
+      - 13. Agents: chapters/13-agents.md
+      - 14. Generative media: chapters/14-generative-media.md
+  - Decisions and operations:
+      - 15. Reinforcement learning: chapters/15-reinforcement.md
+      - 16. MLOps and safety: chapters/16-mlops.md
+  - Enterprise kit:
+      - Reference architecture: enterprise/architecture.md
+      - Security and threats: enterprise/security.md
+      - Incident runbook: enterprise/runbook.md
+      - Governance templates: enterprise/templates.md
+      - Cost and capacity: enterprise/cost.md

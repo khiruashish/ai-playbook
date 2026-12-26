@@ -1,0 +1,13 @@
+Predictions: [ 6 12  9 30 36]
+Errors: [  0   0   0 -10 -12]
+      type  km  fare  per_km
+0     city   2     6     3.0
+1     city   4    12     3.0
+2     city   3     9     3.0
+3  airport  10    40     4.0
+4  airport  12    48     4.0
+Average fare: 23.0
+type
+airport    4.0
+city       3.0
+Name: per_km, dtype: float64

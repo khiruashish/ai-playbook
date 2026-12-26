@@ -1,0 +1,8 @@
+Episode 1 value of going right: [0.0, 0.0, 0.0, 5.0]
+Episode 2 value of going right: [0.0, 0.0, 2.25, 7.5]
+Episode 3 value of going right: [0.0, 1.01, 4.5, 8.75]
+Episode 200 value of going right: [7.29, 8.1, 9.0, 10.0]
+Cell 0 {'left': 6.56, 'right': 7.29} -> go right
+Cell 1 {'left': 6.56, 'right': 8.1} -> go right
+Cell 2 {'left': 7.29, 'right': 9.0} -> go right
+Cell 3 {'left': 8.1, 'right': 10.0} -> go right

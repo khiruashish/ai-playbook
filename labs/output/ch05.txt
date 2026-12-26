@@ -1,0 +1,10 @@
+Price per km: 3.0
+Start fee: 2.0
+Fare for 6 km: 20.0
+3 nearest neighbours say: orange
+Decision tree says: apple
+|--- smoothness <= 5.50
+|   |--- class: orange
+|--- smoothness >  5.50
+|   |--- class: apple
+

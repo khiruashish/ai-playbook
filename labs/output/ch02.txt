@@ -1,0 +1,6 @@
+Email score: 8
+Step 1: price 2.600, loss 0.640
+Step 2: price 2.920, loss 0.026
+Step 3: price 2.984, loss 0.001
+Step 4: price 2.997, loss 0.000
+Step 5: price 2.999, loss 0.000

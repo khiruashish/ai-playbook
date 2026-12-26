@@ -1,0 +1,10 @@
+One neuron: 3
+Switches 0 0 -> light 0
+Switches 0 1 -> light 1
+Switches 1 0 -> light 1
+Switches 1 1 -> light 0
+Step 1: output was 4.00, loss was 4.00
+Step 2: output was 4.83, loss was 1.38
+Step 3: output was 5.37, loss was 0.40
+Step 4: output was 5.68, loss was 0.10
+Step 5: output was 5.85, loss was 0.02

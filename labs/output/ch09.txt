@@ -1,0 +1,12 @@
+Image:
+ [[0 0 9 9 9]
+ [0 0 9 9 9]
+ [0 0 9 9 9]
+ [0 0 9 9 9]
+ [0 0 9 9 9]]
+Edge map:
+ [[27 27  0]
+ [27 27  0]
+ [27 27  0]]
+Normal test images: 98%
+Shifted by one pixel: 47%

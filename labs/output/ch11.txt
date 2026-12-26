@@ -1,0 +1,8 @@
+after 'the': cat 40%
+after 'the': mat 20%
+after 'the': dog 20%
+after 'the': sofa 20%
+Generated: the cat ate . the mat . the
+Temperature 0.5 {'mat': '88%', 'sofa': '12%', 'moon': '0%'}
+Temperature 1 {'mat': '71%', 'sofa': '26%', 'moon': '4%'}
+Temperature 2 {'mat': '55%', 'sofa': '33%', 'moon': '12%'}

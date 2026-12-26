@@ -1,0 +1,9 @@
+Goal: Find the cheapest way for 4 people to travel
+Step 1: get_price ['train ticket'] -> 12
+Step 2: multiply [12, 4] -> 48
+Step 3: get_price ['taxi'] -> 40
+Take the taxi. Train 48, taxi 40.
+Goal: Same goal, but only 2 steps allowed
+Step 1: get_price ['train ticket'] -> 12
+Step 2: multiply [12, 4] -> 48
+Stopped: too many steps. Ask a person.
