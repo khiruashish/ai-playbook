@@ -1,0 +1,14 @@
+Rank  4:  32,768 numbers instead of 16,777,216 (0.20%)
+Rank  8:  65,536 numbers instead of 16,777,216 (0.39%)
+Rank 16: 131,072 numbers instead of 16,777,216 (0.78%)
+
+Error before training: 10.450
+Rank 1: error 4.951, trained 64 of 1024 numbers
+Rank 3: error 0.000, trained 192 of 1024 numbers
+Rank 8: error 0.000, trained 512 of 1024 numbers
+
+A model with 8 billion weights:
+16 bits: 16 GB
+ 8 bits: 8 GB, average weight changes by 1.0%
+ 4 bits: 4 GB, average weight changes by 18.3%
+ 2 bits: 2 GB, average weight changes by 94.9%

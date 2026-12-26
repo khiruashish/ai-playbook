@@ -1,0 +1,10 @@
+Q: Which shops are affected if Nordpack stops?
+One search finds:
+    Nordpack supplies gift boxes
+Following links finds:
+    Nordpack supplies gift boxes
+    gift boxes are used in the winter hamper
+    the winter hamper is sold in the Oslo shop
+    the winter hamper is sold in the web shop
+One search: recall 58%, passages not needed: 1
+Following links: recall 100%, passages not needed: 1

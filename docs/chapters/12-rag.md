@@ -92,6 +92,8 @@ This lab repeats the idea with numbers small enough to check by hand. Install wh
     --8<-- "labs/output/ch12.txt"
     ```
 
+**Go deeper:** [chapter 18](18-advanced-rag.md) covers questions that need several searches, and [chapter 19](19-customising-models.md) covers fine-tuning in detail.
+
 ## Before production
 
 - [ ] Permissions are applied inside the search and tested with a low-access account.

@@ -1,0 +1,9 @@
+Because Maya bought a tent:
+   sleeping bag 0.82
+   torch        0.41
+
+Average error per day, in items:
+   Same as yesterday      12.3
+   Average of all days    11.8
+   Same day last week     2.0
+   Last week plus growth  0.6

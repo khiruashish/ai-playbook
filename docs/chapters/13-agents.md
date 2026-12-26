@@ -83,6 +83,8 @@ This lab repeats the idea with numbers small enough to check by hand. It needs o
     --8<-- "labs/output/ch13.txt"
     ```
 
+**Go deeper:** [chapter 20](20-advanced-agents.md) covers teams of agents, memory and testing.
+
 ## Before production
 
 - [ ] A fixed workflow was considered first.

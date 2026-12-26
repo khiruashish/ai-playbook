@@ -1,0 +1,11 @@
+starting points        10.0
+income                +36.0
+debt                  -18.0
+years as a customer    +8.0
+score                  36.0  needed 50: no
+With debt of 2.6 or less, the answer would be yes.
+
+Exact counts give Sam away: 101 against 100
+With noise, with Sam:    [102.9 102.9 101.1  99.9]
+With noise, without Sam: [95.5 99.5 99.6 95.2]
+Average of 20,000 answers: 101.0, so the number of questions must be limited

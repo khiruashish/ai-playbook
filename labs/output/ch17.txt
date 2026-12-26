@@ -1,0 +1,11 @@
+Send everything: 6385 tokens, window is 1000
+Newest first: 520 tokens, knows about the allergy: NO
+   - Chat about gift wrap
+   - Three matching gift boxes
+   - Question: suggest a gift box
+Most useful first: 655 tokens, knows about the allergy: yes
+   - House rules
+   - Customer: I have a nut allergy
+   - Chat about gift wrap
+   - Three matching gift boxes
+   - Question: suggest a gift box

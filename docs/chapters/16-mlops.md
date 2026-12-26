@@ -94,6 +94,8 @@ Build one small system for one real person. Bring these to the review:
 5. A sequence diagram of a normal request **and** of a failure.
 6. A completed [release gate](../enterprise/templates.md#release-gate).
 
+**Go deeper:** [chapter 22](22-responsible-ai.md) covers explaining decisions, privacy and the EU AI Act.
+
 ## Before production
 
 - [ ] Inputs, predictions and outcomes are monitored, as well as uptime.

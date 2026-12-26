@@ -1,5 +1,5 @@
 site_name: AI Playbook
-site_description: From first principles to production. Sixteen AI chapters with interactive 3D models, real system diagrams, runnable labs and questions with answers.
+site_description: From first principles to production. Twenty-two AI chapters with interactive 3D models, real system diagrams, runnable labs and questions with answers.
 site_url: https://khiruashish.github.io/ai-playbook/
 copyright: Example company and incidents are fictional and used for teaching.
 
@@ -103,6 +103,13 @@ nav:
   - Decisions and operations:
       - 15. Reinforcement learning: chapters/15-reinforcement.md
       - 16. MLOps and safety: chapters/16-mlops.md
+  - Going further:
+      - 17. Context engineering: chapters/17-context-engineering.md
+      - 18. Advanced RAG: chapters/18-advanced-rag.md
+      - 19. Customising models: chapters/19-customising-models.md
+      - 20. Advanced agents: chapters/20-advanced-agents.md
+      - 21. Recommendations and forecasting: chapters/21-recommendations-forecasting.md
+      - 22. Responsible AI: chapters/22-responsible-ai.md
   - Enterprise kit:
       - Reference architecture: enterprise/architecture.md
       - Security and threats: enterprise/security.md

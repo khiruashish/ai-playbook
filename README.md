@@ -1,12 +1,12 @@
 # AI Playbook
 
-Sixteen chapters from "what is AI?" to running it safely in production, plus an enterprise kit. Built with MkDocs Material and a custom 3D layer.
+Twenty-two chapters from "what is AI?" to running it safely in production, plus an enterprise kit. Built with MkDocs Material and a custom 3D layer.
 
 ## What is inside
 
 | Section | Contents |
 |---|---|
-| 16 chapters | An incident, an interactive 3D scene, a sequence diagram, a design diagram, what it solves, a runnable lab, a production checklist, questions and answers |
+| 22 chapters | An incident, an interactive 3D scene, a sequence diagram, a design diagram, what it solves, a runnable lab, a production checklist, questions and answers |
 | Enterprise kit | Reference architecture, security, incident runbook, governance templates, cost and capacity |
 | `labs/` | One small Python program per chapter. The site shows their real output |
 

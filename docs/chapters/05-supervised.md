@@ -83,6 +83,8 @@ This lab repeats the idea with numbers small enough to check by hand. Install wh
     --8<-- "labs/output/ch05.txt"
     ```
 
+**Go deeper:** [chapter 21](21-recommendations-forecasting.md) uses these ideas for recommendations and sales forecasts.
+
 ## Before production
 
 - [ ] A baseline is recorded, and the model beats it on unseen data.

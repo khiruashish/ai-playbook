@@ -97,6 +97,8 @@ This lab repeats the idea with numbers small enough to check by hand. It needs o
     --8<-- "labs/output/ch11.txt"
     ```
 
+**Go deeper:** [chapter 17](17-context-engineering.md) shows how to choose what the model reads in a long chat.
+
 ## Before production
 
 - [ ] Prompts are in version control and have a test set.

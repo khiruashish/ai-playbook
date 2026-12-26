@@ -8,7 +8,7 @@ hide:
 <div class="home" markdown="0">
 <div>
 <h1>Build AI that survives production</h1>
-<p>Sixteen chapters take you from the first idea to a system your company can run, explain and switch off. Each one starts with something going wrong, shows the design that fixes it, and ends with questions and answers.</p>
+<p>Twenty-two chapters take you from the first idea to a system your company can run, explain and switch off. Each one starts with something going wrong, shows the design that fixes it, and ends with questions and answers.</p>
 <a class="md-button md-button--primary" href="chapters/01-what-is-ai/">Start with chapter 1</a>
 <a class="md-button" href="enterprise/architecture/">See the architecture</a>
 </div>
@@ -51,6 +51,17 @@ hide:
 <a class="tile" href="chapters/16-mlops/"><b>16</b><strong>MLOps and safety</strong><span>Notice the drift before your customers do.</span></a>
 </div>
 
+## Going further
+
+<div class="tiles" markdown="0">
+<a class="tile" href="chapters/17-context-engineering/"><b>17</b><strong>Context engineering</strong><span>See a nut allergy fall out of the window, then save it.</span></a>
+<a class="tile" href="chapters/18-advanced-rag/"><b>18</b><strong>Advanced RAG</strong><span>Follow the links that a single search cannot see.</span></a>
+<a class="tile" href="chapters/19-customising-models/"><b>19</b><strong>Customising models</strong><span>Teach a new skill by training under 1% of a layer.</span></a>
+<a class="tile" href="chapters/20-advanced-agents/"><b>20</b><strong>Advanced agents</strong><span>Run a team that cannot pay the same bill twice.</span></a>
+<a class="tile" href="chapters/21-recommendations-forecasting/"><b>21</b><strong>Recommendations and forecasting</strong><span>Beat "the same as last week", or use it.</span></a>
+<a class="tile" href="chapters/22-responsible-ai/"><b>22</b><strong>Responsible AI</strong><span>Give Sam a real reason, and a way to appeal.</span></a>
+</div>
+
 ## Enterprise kit
 
 <div class="tiles" markdown="0">
@@ -68,11 +79,11 @@ flowchart LR
   P["A business problem"] --> C1{"Would a simple rule solve it?"}
   C1 -- Yes --> R["Write the rule<br/>Chapter 1"]
   C1 -- No --> C2{"What is the answer?"}
-  C2 -- "A number or category" --> ML["Supervised learning<br/>Chapters 4, 5, 7"]
+  C2 -- "A number or category" --> ML["Supervised learning<br/>Chapters 4, 5, 7, 21"]
   C2 -- "Unknown groups" --> CL["Clustering<br/>Chapter 6"]
-  C2 -- "Text or media" --> G["Generative AI<br/>Chapters 10 to 14"]
-  C2 -- "A series of actions" --> RL["Agents or RL<br/>Chapters 13, 15"]
-  ML --> OPS["Release, watch, improve<br/>Chapter 16"]
+  C2 -- "Text or media" --> G["Generative AI<br/>Chapters 10 to 14,<br/>17 to 19"]
+  C2 -- "A series of actions" --> RL["Agents or RL<br/>Chapters 13, 15, 20"]
+  ML --> OPS["Release, watch, improve<br/>Chapters 16, 22"]
   CL --> OPS
   G --> OPS
   RL --> OPS

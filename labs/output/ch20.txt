@@ -1,0 +1,13 @@
+10 steps, no checks:       60% finish correctly
+10 steps, check and retry: 93% finish correctly
+
+Research: Nordpack is the cheapest
+Buy:      order placed
+Buy again after a crash: PO-77 was already done, nothing repeated
+
+Trace:
+   researcher, attempt 1: no source given
+   researcher, attempt 2: ok
+   buyer, attempt 1: ok
+   buyer, attempt 1: ok
+Total spent: 400
