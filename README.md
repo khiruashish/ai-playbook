@@ -28,7 +28,7 @@ pip install -r requirements-labs.txt && python labs/run_all.py
 
 ## Publish it
 
-**GitHub Pages:** in the repository settings, open Pages and choose "GitHub Actions" as the source. Each push to `main` runs the labs, builds in strict mode and deploys. Pages for a private repository depends on your GitHub plan. The published site may be public even when the repository is private, so check its visibility first.
+**GitHub Pages:** each push to `main` runs the labs, builds in strict mode and publishes the result to the `gh-pages` branch. Once, in the repository settings, open Pages, set the source to "Deploy from a branch", choose `gh-pages` and `/ (root)`, and save. Do not edit `gh-pages` by hand, because each release replaces it. The published site may be public even when the repository is private, so check its visibility first.
 
 **Your own servers:**
 
